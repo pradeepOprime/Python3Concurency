@@ -1,0 +1,38 @@
+Metadata-Version: 2.4
+Name: python3-concurrency-fundamentals
+Version: 0.1.0
+Summary: A sample workspace demonstrating Python 3 concurrency fundamentals.
+Author: Python Concurrency Workspace
+License: MIT
+Project-URL: Repository, https://example.com/python3-concurrency-fundamentals
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+
+# Python 3 Concurrency Fundamentals
+
+This workspace contains examples and exercises for Python concurrency using:
+
+- `threading`
+- `asyncio`
+- `multiprocessing`
+
+## Setup
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install --upgrade pip
+python3 -m pip install -r requirements.txt
+```
+
+## Run examples
+
+```bash
+python -m concurrency_fundamentals.examples
+```
+
+## Run tests
+
+```bash
+python -m pytest
+```
